@@ -1,407 +1,745 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Katam Anusha Rani | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
+    <title>Katam Anusha Rani | AI & Data Science Portfolio</title>
 
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      scroll-behavior:smooth;
-      font-family: Arial, sans-serif;
-    }
+    <meta name="description"
+        content="Professional Portfolio of Katam Anusha Rani | Artificial Intelligence & Data Science Student">
 
-    body{
-      background:#0f172a;
-      color:white;
-    }
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
-    header{
-      width:100%;
-      padding:20px 10%;
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      background:#111827;
-      position:fixed;
-      top:0;
-      z-index:1000;
-    }
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    header h1{
-      color:#38bdf8;
-    }
-
-    nav a{
-      color:white;
-      text-decoration:none;
-      margin-left:20px;
-      font-size:18px;
-      transition:0.3s;
-    }
-
-    nav a:hover{
-      color:#38bdf8;
-    }
-
-    section{
-      min-height:100vh;
-      padding:120px 10% 50px;
-    }
-
-    .home{
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      flex-wrap:wrap;
-    }
-
-    .home-text{
-      max-width:600px;
-    }
-
-    .home-text h2{
-      font-size:55px;
-      margin-bottom:10px;
-    }
-
-    .home-text h3{
-      color:#38bdf8;
-      margin-bottom:20px;
-      font-size:30px;
-    }
-
-    .home-text p{
-      line-height:1.8;
-      font-size:18px;
-    }
-
-    .btn{
-      display:inline-block;
-      margin-top:20px;
-      padding:12px 25px;
-      background:#38bdf8;
-      color:black;
-      text-decoration:none;
-      border-radius:8px;
-      font-weight:bold;
-      transition:0.3s;
-    }
-
-    .btn:hover{
-      background:white;
-    }
-
-    .profile-circle{
-      width:320px;
-      height:320px;
-      border:6px solid #38bdf8;
-      border-radius:50%;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      overflow:hidden;
-      margin-top:20px;
-    }
-
-    .profile-circle img{
-      width:100%;
-      height:100%;
-      object-fit:cover;
-    }
-
-    h2.section-title{
-      text-align:center;
-      font-size:40px;
-      color:#38bdf8;
-      margin-bottom:40px;
-    }
-
-    .card{
-      background:#1e293b;
-      padding:25px;
-      margin-bottom:20px;
-      border-radius:12px;
-    }
-
-    ul{
-      padding-left:20px;
-    }
-
-    li{
-      margin-bottom:10px;
-    }
-
-    .skills-container{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-      gap:20px;
-    }
-
-    .skill-box{
-      background:#1e293b;
-      padding:20px;
-      text-align:center;
-      border-radius:10px;
-      transition:0.3s;
-    }
-
-    .skill-box:hover{
-      transform:translateY(-5px);
-      background:#38bdf8;
-      color:black;
-    }
-
-    footer{
-      text-align:center;
-      padding:20px;
-      background:#111827;
-      margin-top:30px;
-    }
-
-    @media(max-width:900px){
-
-      .home{
-        flex-direction:column;
-        text-align:center;
-      }
-
-      .home-text h2{
-        font-size:40px;
-      }
-
-      .profile-circle{
-        width:250px;
-        height:250px;
-      }
-
-      nav a{
-        margin-left:10px;
-        font-size:15px;
-      }
-
-    }
-
-  </style>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- Header -->
+<!-- ================= Navbar ================= -->
 
-  <header>
-    <h1>Anusha</h1>
+<header>
+
+    <div class="logo">
+
+        <span>Anusha.</span>
+
+    </div>
 
     <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#education">Education</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#contact">Contact</a>
+
     </nav>
-  </header>
 
-  <!-- Home Section -->
+</header>
 
-  <section class="home" id="home">
+<!-- ================= Hero ================= -->
 
-    <div class="home-text">
+<section class="hero" id="home">
 
-      <h2>Katam Anusha Rani</h2>
+<div class="hero-content">
 
-      <h3>AI & Data Science Student | Python Learner</h3>
+<h4>Hello, I'm</h4>
 
-      <p>
-        Motivated and enthusiastic Artificial Intelligence & Data Science student 
-        seeking an internship opportunity to improve technical skills, gain practical 
-        knowledge, and contribute to real-world projects.
-      </p>
+<h1>Katam Anusha Rani</h1>
 
-      <a href="#projects" class="btn">View Projects</a>
-      <a href="#contact" class="btn">Contact Me</a>
+<h2><span id="typing"></span></h2>
+
+<p>
+
+Passionate about Artificial Intelligence, Programming,
+Data Analysis, Web Development and Modern Technologies.
+
+Currently pursuing B.Tech in Artificial Intelligence and Data Science.
+
+My goal is to become a successful AI & Software Engineer.
+
+</p>
+
+<div class="buttons">
+
+<a href="#projects" class="btn">
+
+View Projects
+
+</a>
+
+<a href="resume.pdf" class="btn2">
+
+Download Resume
+
+</a>
+
+</div>
+
+<div class="social-icons">
+
+<a href="https://github.com/anusharanikattam" target="_blank">
+
+<i class="fab fa-github"></i>
+
+</a>
+
+<a href="https://www.linkedin.com/in/anusha-rani-677164296"
+
+target="_blank">
+
+<i class="fab fa-linkedin"></i>
+
+</a>
+
+<a href="mailto:anushalrani7@gmail.com">
+
+<i class="fa-solid fa-envelope"></i>
+
+</a>
+
+<a href="https://anusharanikattam.github.io/anusharani.portfolio/"
+
+target="_blank">
+
+<i class="fa-solid fa-globe"></i>
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/profile.jpg"
+
+alt="Katam Anusha Rani">
+
+</div>
+
+</section>
+
+<!-- ================= About ================= -->
+
+<section id="about">
+
+<h2 class="heading">
+
+About Me
+
+</h2>
+
+<div class="about-container">
+
+<div class="about-image">
+
+<img src="images/profile.jpg"
+
+alt="Profile">
+
+</div>
+
+<div class="about-content">
+
+<h3>
+
+AI & Data Science Student
+
+</h3>
+
+<p>
+
+Hello! I'm <strong>Katam Anusha Rani</strong>, currently pursuing my Bachelor of Technology in Artificial Intelligence and Data Science at Sri Venkateswara College of Technology.
+
+I am passionate about Artificial Intelligence, Programming, Web Development, Data Analysis and learning emerging technologies.
+
+I enjoy building real-world projects that solve practical problems and improve my programming skills.
+
+I believe in continuous learning, teamwork, discipline and hard work.
+
+</p>
+
+<div class="about-info">
+
+<div>
+
+<h4>Name</h4>
+
+<p>Katam Anusha Rani</p>
+
+</div>
+
+<div>
+
+<h4>Email</h4>
+
+<p>anushalrani7@gmail.com</p>
+
+</div>
+
+<div>
+
+<h4>Location</h4>
+
+<p>Andhra Pradesh, India</p>
+
+</div>
+
+<div>
+
+<h4>Degree</h4>
+
+<p>B.Tech AI & Data Science</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= Hobbies ================= -->
+
+<section id="hobbies">
+
+<h2 class="heading">
+
+Hobbies & Interests
+
+</h2>
+
+<div class="hobby-container">
+
+<div class="hobby-card">
+
+<i class="fas fa-music"></i>
+
+<h3>Listening to Music</h3>
+
+<p>
+
+Listening to music helps me relax, stay motivated, and improve my focus while studying and working on projects.
+
+</p>
+
+</div>
+
+<div class="hobby-card">
+
+<i class="fas fa-book"></i>
+
+<h3>Reading Books</h3>
+
+<p>
+
+I enjoy reading books that improve my knowledge, communication skills, and personal development.
+
+</p>
+
+</div>
+
+<div class="hobby-card">
+
+<i class="fas fa-laptop-code"></i>
+
+<h3>Learning New Technologies</h3>
+
+<p>
+
+I love exploring Artificial Intelligence, programming languages, web development, and the latest technologies.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= Education ================= -->
+
+<section id="education">
+
+    <h2 class="heading">Education</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>B.Tech in Artificial Intelligence & Data Science</h3>
+                <h4>Sri Venkateswara College of Technology</h4>
+                <span>2023 - 2027</span>
+                <p>
+                    Currently pursuing my Bachelor's degree with a focus on Artificial Intelligence,
+                    Data Science, Machine Learning, Programming, and Software Development.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>Intermediate (MPC)</h3>
+                <h4>Andhra Pradesh Model School & Junior College</h4>
+                <span>2021 - 2023</span>
+                <p>Percentage: <strong>60%</strong></p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>SSC</h3>
+                <h4>Kasturba Gandhi Balika Vidyalaya</h4>
+                <span>2020 - 2021</span>
+                <p>Percentage: <strong>88%</strong></p>
+            </div>
+        </div>
 
     </div>
 
-    <div class="profile-circle">
-      <img src="https://via.placeholder.com/300" alt="Profile Image">
+</section>
+
+<!-- ================= Skills ================= -->
+
+<section id="skills">
+
+<h2 class="heading">Technical Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill-card">Python</div>
+
+<div class="skill-card">Java</div>
+
+<div class="skill-card">SQL</div>
+
+<div class="skill-card">HTML5</div>
+
+<div class="skill-card">CSS3</div>
+
+<div class="skill-card">JavaScript</div>
+
+<div class="skill-card">MS Excel</div>
+
+<div class="skill-card">Data Analysis</div>
+
+<div class="skill-card">Data Visualization</div>
+
+<div class="skill-card">Git & GitHub</div>
+
+<div class="skill-card">Communication</div>
+
+<div class="skill-card">Problem Solving</div>
+
+<div class="skill-card">Teamwork</div>
+
+<div class="skill-card">Quick Learning</div>
+
+</div>
+
+</section>
+
+<!-- ================= Certifications ================= -->
+
+<section id="certifications">
+
+<h2 class="heading">Certifications</h2>
+
+<div class="certificate-container">
+
+<div class="certificate-card">
+
+<i class="fas fa-award"></i>
+
+<h3>Java Programming</h3>
+
+<p>Completed Java Programming Certification.</p>
+
+</div>
+
+<div class="certificate-card">
+
+<i class="fas fa-award"></i>
+
+<h3>MongoDB</h3>
+
+<p>Completed MongoDB Certification.</p>
+
+</div>
+
+<div class="certificate-card">
+
+<i class="fas fa-award"></i>
+
+<h3>Infosys Springboard</h3>
+
+<p>Completed multiple technical learning courses.</p>
+
+</div>
+
+<div class="certificate-card">
+
+<i class="fas fa-award"></i>
+
+<h3>CodeChef Java</h3>
+
+<p>Completed Java Programming Course.</p>
+
+</div>
+
+<div class="certificate-card">
+
+<i class="fas fa-award"></i>
+
+<h3>Machine Learning Virtual Internship</h3>
+
+<p>Learned Machine Learning fundamentals and AI concepts.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= Internship ================= -->
+
+<section id="experience">
+
+<h2 class="heading">Internship Experience</h2>
+
+<div class="experience-card">
+
+<h3>Web Development Internship</h3>
+
+<h4>The Entrepreneurship Network</h4>
+
+<p>
+
+Worked on modern responsive websites using HTML, CSS and JavaScript.
+
+Developed portfolio websites and web applications while improving programming,
+teamwork, communication and problem-solving skills.
+
+</p>
+
+</div>
+
+</section>
+<!-- ================= Projects ================= -->
+
+<section id="projects">
+
+    <h2 class="heading">My Projects</h2>
+
+    <div class="project-container">
+
+        <!-- Project 1 -->
+
+        <div class="project-card">
+
+            <img src="images/skills-system.png" alt="Skills Requirement System">
+
+            <div class="project-content">
+
+                <h3>Skills Requirement System</h3>
+
+                <p>
+
+                    A modern web application that helps students identify the skills
+                    required for various IT careers.
+
+                    Users can compare their existing skills with industry requirements
+                    and receive learning recommendations to improve their career readiness.
+
+                </p>
+
+                <h4>Technologies Used</h4>
+
+                <div class="project-tech">
+
+                    <span>HTML5</span>
+
+                    <span>CSS3</span>
+
+                    <span>JavaScript</span>
+
+                </div>
+
+                <div class="project-buttons">
+
+                    <a href="https://anusharanikattam.github.io/skills-requirement-system-/" target="_blank" class="btn">
+
+                        Live Demo
+
+                    </a>
+
+                    <a href="https://github.com/anusharanikattam" target="_blank" class="btn">
+
+                        GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Project 2 -->
+
+        <div class="project-card">
+
+            <img src="images/fuelgo.png" alt="FuelGo Website">
+
+            <div class="project-content">
+
+                <h3>FuelGo - Online Fuel Delivery Website</h3>
+
+                <p>
+
+                    FuelGo is a responsive online fuel delivery platform where users can
+                    order petrol or diesel online.
+
+                    Features include login, online ordering, location-based delivery,
+                    order tracking, payment options, delivery management and an admin dashboard.
+
+                </p>
+
+                <h4>Technologies Used</h4>
+
+                <div class="project-tech">
+
+                    <span>HTML5</span>
+
+                    <span>CSS3</span>
+
+                    <span>JavaScript</span>
+
+                </div>
+
+                <div class="project-buttons">
+
+                    <a href="#" class="btn">
+
+                        Live Demo
+
+                    </a>
+
+                    <a href="https://github.com/anusharanikattam" target="_blank" class="btn">
+
+                        GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
 
-  </section>
+</section>
 
-  <!-- About Section -->
 
-  <section id="about">
+<!-- ================= Contact ================= -->
 
-    <h2 class="section-title">About Me</h2>
+<section id="contact">
 
-    <div class="card">
-      <p>
-        I am an Artificial Intelligence & Data Science student with interest in 
-        programming, data handling, and web development. I enjoy learning new 
-        technologies and improving my technical knowledge through projects and practice.
-      </p>
-    </div>
+<h2 class="heading">
 
-  </section>
+Contact Me
 
-  <!-- Education -->
+</h2>
 
-  <section id="education">
+<div class="contact-container">
 
-    <h2 class="section-title">Education</h2>
+<form>
 
-    <div class="card">
-      <h3>B.Tech – Artificial Intelligence & Data Science</h3>
-      <p>Sri Venkateswara College of Technology</p>
-      <p>2023 – 2027</p>
-    </div>
+<input type="text"
 
-    <div class="card">
-      <h3>Intermediate (MPC)</h3>
-      <p>AP Model School and Junior College – 60%</p>
-      <p>2021 – 2023</p>
-    </div>
+placeholder="Your Name"
 
-    <div class="card">
-      <h3>SSC</h3>
-      <p>Kasturba Gandhi Balika Vidyalaya – 88%</p>
-      <p>2020 – 2021</p>
-    </div>
+required>
 
-  </section>
+<input type="email"
 
-  <!-- Skills -->
+placeholder="Your Email"
 
-  <section id="skills">
+required>
 
-    <h2 class="section-title">Technical Skills</h2>
+<textarea
 
-    <div class="skills-container">
+rows="6"
 
-      <div class="skill-box">Python Basics</div>
-      <div class="skill-box">C Programming Basics</div>
-      <div class="skill-box">MS Excel</div>
-      <div class="skill-box">MS Word</div>
-      <div class="skill-box">Data Handling</div>
-      <div class="skill-box">Data Visualization Basics</div>
+placeholder="Your Message"
 
-    </div>
+required>
 
-  </section>
+</textarea>
 
-  <!-- Projects -->
+<button type="submit"
 
-  <section id="projects">
+class="btn">
 
-    <h2 class="section-title">Projects</h2>
+Send Message
 
-    <div class="card">
-      <h3>Python Mini Project</h3>
-      <p>
-        Worked on basic Python concepts like loops, conditions, and functions.
-      </p>
-    </div>
+</button>
 
-    <div class="card">
-      <h3>Excel Data Analysis Practice</h3>
-      <p>
-        Performed data cleaning, organizing data, and creating charts using Excel.
-      </p>
-    </div>
+</form>
 
-  </section>
+<div class="contact-info">
 
-  <!-- Certifications -->
+<h3>Let's Connect</h3>
 
-  <section id="certifications">
+<p>
 
-    <h2 class="section-title">Certifications</h2>
+I am always interested in internships,
 
-    <div class="card">
-      <ul>
-        <li>Java Certification</li>
-        <li>MongoDB Certification</li>
-        <li>Infosys Springboard Courses</li>
-        <li>CodeChef Learning Program</li>
-      </ul>
-    </div>
+placement opportunities,
 
-  </section>
+and learning new technologies.
 
-  <!-- Soft Skills -->
+</p>
 
-  <section id="softskills">
+<p>
 
-    <h2 class="section-title">Soft Skills</h2>
+<i class="fas fa-envelope"></i>
 
-    <div class="card">
-      <ul>
-        <li>Quick Learner</li>
-        <li>Team Work</li>
-        <li>Communication Skills</li>
-        <li>Time Management</li>
-        <li>Hardworking</li>
-      </ul>
-    </div>
+<a href="mailto:anushalrani7@gmail.com">
 
-  </section>
+anushalrani7@gmail.com
 
-  <!-- Languages -->
+</a>
 
-  <section id="languages">
+</p>
 
-    <h2 class="section-title">Languages</h2>
+<p>
 
-    <div class="card">
-      <ul>
-        <li>English</li>
-        <li>Telugu</li>
-        <li>Tamil</li>
-      </ul>
-    </div>
+<i class="fab fa-github"></i>
 
-  </section>
+<a href="https://github.com/anusharanikattam"
 
-  <!-- Hobbies -->
+target="_blank">
 
-  <section id="hobbies">
+github.com/anusharanikattam
 
-    <h2 class="section-title">Hobbies</h2>
+</a>
 
-    <div class="card">
-      <ul>
-        <li>Reading Books</li>
-        <li>Learning New Technologies</li>
-        <li>Exploring AI Tools</li>
-      </ul>
-    </div>
+</p>
 
-  </section>
+<p>
 
-  <!-- Contact -->
+<i class="fab fa-linkedin"></i>
 
-  <section id="contact">
+<a href="https://www.linkedin.com/in/anusha-rani-677164296"
 
-    <h2 class="section-title">Contact</h2>
+target="_blank">
 
-    <div class="card">
-      <p>Email: anusha@example.com</p>
-      <p>Phone: +91 7386587994</p>
-      <p>Location: Andhra Pradesh, India</p>
-    </div>
+LinkedIn Profile
 
-  </section>
+</a>
 
-  <!-- Footer -->
+</p>
 
-  <footer>
-    <p>© 2026 Katam Anusha Rani | Portfolio Website</p>
-  </footer>
+<p>
+
+<i class="fas fa-globe"></i>
+
+<a href="https://anusharanikattam.github.io/anusharani.portfolio/"
+
+target="_blank">
+
+Personal Portfolio
+
+</a>
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= Footer ================= -->
+
+<footer>
+
+<div class="footer-content">
+
+<h3>Katam Anusha Rani</h3>
+
+<p>
+
+AI & Data Science Student |
+
+Python Learner |
+
+Future AI Engineer
+
+</p>
+
+<div class="footer-social">
+
+<a href="https://github.com/anusharanikattam" target="_blank">
+
+<i class="fab fa-github"></i>
+
+</a>
+
+<a href="https://www.linkedin.com/in/anusha-rani-677164296" target="_blank">
+
+<i class="fab fa-linkedin"></i>
+
+</a>
+
+<a href="mailto:anushalrani7@gmail.com">
+
+<i class="fas fa-envelope"></i>
+
+</a>
+
+<a href="https://anusharanikattam.github.io/anusharani.portfolio/" target="_blank">
+
+<i class="fas fa-globe"></i>
+
+</a>
+
+</div>
+
+<p class="copyright">
+
+© 2026 Katam Anusha Rani. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
 
 </body>
+
 </html>
